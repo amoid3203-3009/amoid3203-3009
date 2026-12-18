@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330" role="img" aria-label="Abdul Moeed Alam, Applied AI student aiming for AI engineering roles">
+  <style>
+    .bg { fill: #f4f1ea; }
+    .rule { stroke: #d8d2c4; }
+    .eyebrow { fill: #6b6558; font: 600 11px 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; letter-spacing: 2.2px; }
+    .name { fill: #1d1b17; font: 400 68px Georgia, 'Times New Roman', serif; letter-spacing: -1.5px; }
+    .name-it { fill: #1d1b17; font: italic 400 68px Georgia, 'Times New Roman', serif; letter-spacing: -1px; }
+    .accent { fill: #1f7a6d; }
+    .tag { fill: #4a463d; font: 400 15px 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .label { fill: #8a8373; font: 600 10px 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; letter-spacing: 1.8px; }
+    .value { fill: #1d1b17; font: 500 15px 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #161b22; }
+      .rule { stroke: #30363d; }
+      .eyebrow, .label { fill: #8b949e; }
+      .name, .name-it, .value { fill: #e6edf3; }
+      .tag { fill: #b1bac4; }
+      .accent { fill: #3fb9a6; }
+    }
+  </style>
+  <rect class="bg" x="0" y="0" width="900" height="330" rx="14"/>
+  <text class="eyebrow" x="44" y="46">APPLIED AI STUDENT · AI ENGINEERING</text>
+  <text class="eyebrow" x="856" y="46" text-anchor="end">BRADFORD, UNITED KINGDOM</text>
+
+  <text class="name" x="40" y="128">Abdul Moeed</text>
+  <text class="name-it" x="40" y="198">Alam<tspan class="accent">.</tspan></text>
+
+  <text class="tag" x="560" y="164">I build AI models and get them</text>
+  <text class="tag" x="560" y="186">working on real problems, from</text>
+  <text class="tag" x="560" y="208">healthcare to field services.</text>
+
+  <line class="rule" x1="44" y1="244" x2="856" y2="244" stroke-width="1"/>
+  <text class="label" x="44" y="272">NOW</text>
+  <text class="value" x="44" y="296">Final year, BSc Applied AI</text>
+  <text class="label" x="330" y="272">BUILDING</text>
+  <text class="value" x="330" y="296">Voice agents and AI triage</text>
+  <text class="label" x="610" y="272">OPEN TO</text>
+  <text class="value" x="610" y="296">AI engineering roles, UK, 2027</text>
+</svg>
